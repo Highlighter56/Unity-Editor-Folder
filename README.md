@@ -1,6 +1,25 @@
 # Unity-Tools
-Now that I know Unity can have custom buttons, here is where I will store my buttons for easy use and addition to projects
 
-## List of Butons
-### GitForceSave
-In unity, small things like color changes or tags are saved to ram until you closse the project, like tags or colors. This makes working with GitHub Desktop very difficult becuase it cant see that youve changed something until you close the project. Pressing this button will force Unity to write the changes direclty to your disk, so git can see the changes, and then you can commit them.
+This repo is a small copyable Unity editor toolkit. You can clone it, copy the editor file into a project, or keep it as a local reference folder and pull over only the parts you need.
+
+## What it contains
+
+### Dev Tools
+
+This adds a `Dev Tools` menu to the Unity editor with two commands:
+
+- `Force Save Project` saves all open scenes, saves project assets, refreshes the Asset Database, and logs a summary.
+- `Restart Editor` runs the same save routine, then relaunches the current Unity project on Windows before closing the current editor instance.
+
+### Layouts
+
+The `Layouts/` folder stores exported Unity editor layouts such as `Highlighted.wlt`. Layouts are separate from editor scripts, so they should be treated as reusable exports rather than code you drop into every project automatically.
+
+## Recommended workflow
+
+The easiest setup is to copy the editor script into a project’s `Editor` folder and keep the layouts here as exports you import when you want them. If you prefer, you can also clone this repo locally and copy over only the files you need.
+
+## Shortcuts
+
+- `Force Save Project`: `Ctrl+Alt+G`
+- `Restart Editor`: `Ctrl+Alt+Shift+R`
