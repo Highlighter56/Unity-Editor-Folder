@@ -5,7 +5,9 @@ using UnityEngine;
 
 public static class DevTools
 {
-    [MenuItem("Dev Tools/Force Save Project %&g")]
+
+    // ---Force Save Project---
+    [MenuItem("Dev Tools/Force Save Project %#&g")]
     public static void ForceSaveProject()
     {
         SaveProjectState();
@@ -13,6 +15,8 @@ public static class DevTools
         Debug.Log("Dev Tools complete:\n- Saved open scenes\n- Saved assets\n- Refreshed Asset Database\nReady for Git.");
     }
 
+
+    // ---Restart Editor---
     [MenuItem("Dev Tools/Restart Editor %#&r")]
     public static void RestartEditor()
     {

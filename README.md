@@ -21,5 +21,5 @@ The easiest setup is to copy the editor script into a project’s `Editor` folde
 
 ## Shortcuts
 
-- `Force Save Project`: `Ctrl+Alt+G`
-- `Restart Editor`: `Ctrl+Alt+Shift+R`
+- `Force Save Project`:&emsp;`Ctrl+Shift+Alt+G`
+- `Restart Editor`:&emsp;&emsp;&emsp; `Ctrl+Shift+Alt+R`
