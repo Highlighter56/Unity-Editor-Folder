@@ -50,6 +50,28 @@ public static class DevTools
         }
     }
 
+
+    // ---Save and Close---
+    [MenuItem("Dev Tools/Save and Close %#&c")]
+    public static void SaveAndClose()
+    {
+        bool shouldClose = EditorUtility.DisplayDialog(
+            "Save and Close",
+            "Save the current project state and close the Unity editor?",
+            "Save and Close",
+            "Cancel");
+
+        if (!shouldClose)
+        {
+            return;
+        }
+
+        SaveProjectState();
+
+        Debug.Log("Dev Tools is closing the Unity editor after saving the project state.");
+        EditorApplication.delayCall += () => EditorApplication.Exit(0);
+    }
+
     private static void SaveProjectState()
     {
         EditorSceneManager.SaveOpenScenes();
